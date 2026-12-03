@@ -58391,7 +58391,7 @@ function moduleDefs.m356b75b2d82b()
 			local maid = modules.Maid()
 			local VERSION = "1.1.0"
 			local Players = services.Players
-			local SUPPORTED_GAME_IDS = { [1087859240] = true, [6281940032] = true }
+			local SUPPORTED_GAME_IDS = { [1087859240] = true, [6281940032] = true, [7359098240] = true}
 			if not SUPPORTED_GAME_IDS[game.GameId] then
 				return
 			end
